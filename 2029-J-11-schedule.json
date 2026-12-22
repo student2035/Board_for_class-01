@@ -1,0 +1,163 @@
+{
+  "weekdays": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "schedule": [
+    {
+      "startTime": "07:35",
+      "endTime": "07:55",
+      "course": "早读"
+    },
+    {
+      "startTime": "08:00",
+      "endTime": "08:40",
+      "course": "第一节课",
+      "periodNumber": 1,
+      "coursesByDay": {
+        "Mon": "校会",
+        "Tue": "英语",
+        "Wed": "地理",
+        "Thu": "道德与法治",
+        "Fri": "道德与法治"
+      }
+    },
+    {
+      "startTime": "08:40",
+      "endTime": "08:55",
+      "course": "课间休息"
+    },
+    {
+      "startTime": "08:55",
+      "endTime": "09:35",
+      "course": "第二节课",
+      "periodNumber": 2,
+      "coursesByDay": {
+        "Mon": "语文",
+        "Tue": "体育",
+        "Wed": "A",
+        "Thu": "语文",
+        "Fri": "生物"
+      }
+    },
+    {
+      "startTime": "09:35",
+      "endTime": "09:45",
+      "course": "课间休息"
+    },
+    {
+      "startTime": "09:45",
+      "endTime": "09:50",
+      "course": "眼保健操"
+    },
+    {
+      "startTime": "09:50",
+      "endTime": "10:30",
+      "course": "第三节课",
+      "periodNumber": 3,
+      "coursesByDay": {
+        "Mon": "数学",
+        "Tue": "数学",
+        "Wed": "历史",
+        "Thu": "数学",
+        "Fri": "语文"
+      }
+    },
+    {
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "course": "课间操"
+    },
+    {
+      "startTime": "11:00",
+      "endTime": "11:40",
+      "course": "第四节课",
+      "periodNumber": 4,
+      "coursesByDay": {
+        "Mon": "历史",
+        "Tue": "数学",
+        "Wed": "体锻",
+        "Thu": "音乐",
+        "Fri": "英语"
+      }
+    },
+    {
+      "startTime": "11:40",
+      "endTime": "13:00",
+      "course": "午餐、午休"
+    },
+    {
+      "startTime": "13:00",
+      "endTime": "13:40",
+      "course": "第五节课",
+      "periodNumber": 5,
+      "coursesByDay": {
+        "Mon": "信息技术",
+        "Tue": "语文",
+        "Wed": "英语",
+        "Thu": "体育",
+        "Fri": "数学"
+      }
+    },
+    {
+      "startTime": "13:40",
+      "endTime": "13:50",
+      "course": "课间休息"
+    },
+    {
+      "startTime": "13:50",
+      "endTime": "14:30",
+      "course": "第六节课",
+      "periodNumber": 6,
+      "coursesByDay": {
+        "Mon": "信息技术",
+        "Tue": "语文",
+        "Wed": "语文",
+        "Thu": "心理",
+        "Fri": "体育"
+      }
+    },
+    {
+      "startTime": "14:30",
+      "endTime": "14:40",
+      "course": "课间休息"
+    },
+    {
+      "startTime": "14:40",
+      "endTime": "14:45",
+      "course": "眼保健操"
+    },
+    {
+      "startTime": "14:45",
+      "endTime": "15:25",
+      "course": "第七节课",
+      "periodNumber": 7,
+      "coursesByDay": {
+        "Mon": "英语",
+        "Tue": "生物",
+        "Wed": "数学",
+        "Thu": "英语",
+        "Fri": "历史"
+      }
+    },
+    {
+      "startTime": "15:25",
+      "endTime": "15:40",
+      "course": "课间休息",
+      "onlyMonday": true
+    },
+    {
+      "startTime": "15:40",
+      "endTime": "16:20",
+      "course": "第八节课",
+      "periodNumber": 8,
+      "coursesByDay": {
+        "Mon": "体育"
+      },
+      "onlyMonday": true
+    }
+  ]
+}
