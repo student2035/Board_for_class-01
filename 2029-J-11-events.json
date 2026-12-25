@@ -6,7 +6,7 @@
     "Tuesday": [],
     "Wednesday": [{"starttime":"15:40","endtime":"17:20","event":"数学学科活动","istquiz":true}],
     "Thursday": [{"starttime":"15:40","endtime":"17:10","event":"英语学科活动","istquiz":true}],
-    "Friday": [{"starttime":"15:40","endtime":"16:40","event":"语文学科活动","istquiz":true}],
+    "Friday": [{"starttime":"15:40","endtime":"16:50","event":"语文学科活动","istquiz":true}],
     "Saturday": [],
     "Sunday": []
   }
